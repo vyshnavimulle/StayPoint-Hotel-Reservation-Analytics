@@ -128,7 +128,7 @@ Demand is healthy and spread evenly across hotels and cities. The biggest opport
 ├── README.md
 ├── StayPoint\_Hotel\_Analytics.pbix      Power BI report (open with Power BI Desktop)
 ├── StayPoint\_Hotel\_Report.pdf          All 6 pages as a PDF
-└── images/                             Page previews, model view, applied steps
+└── Page previews, model view, applied steps
 ```
 
 ## ▶️ How to Open
